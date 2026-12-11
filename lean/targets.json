@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-062817-DF5A-LengthEnumeratorForHalvingPartitionsOfOneMoreThanAPowerOfTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "With halving partitions as in c1, let $a_\\ell(n)$ be the number of halving partitions of $n$ of length $\\ell$ and $a(n)=\\sum_\\ell a_\\ell(n)$. Put $T_r=2^r+r+1$ for $r\\ge1$ and $R_m=\\#\\{r\\ge1:T_r\\le m\\}$. For every $m\\ge2$, $\\sum_{\\ell\\ge0}a_\\ell(2^m+1)z^\\ell=z^m(1+z+z^2)+\\sum_{r=1}^{R_m}z^{m-r}$; in particular $b_m:=a(2^m+1)=3+R_m$.",
+          "title": "Length enumerator for halving partitions of one more than a power of two",
+          "value": "It gives an exact classification of the halving partitions of one more than a power of two. The resulting step function, the number of these partitions as a function of the exponent, has first difference with long zero blocks, which drives the nonregularity theorem and all the dyadic corollaries.\n\nThe proof classifies halving chains starting from one more than a power of two: the chain follows an upper branch through the values one more than successively smaller powers of two, and then is forced into powers of two. Counting the admissible exit points by length gives the polynomial. For each positive index, the condition that its threshold, the sum of the index-th power of two, the index itself and one, does not exceed the exponent says exactly when the corresponding extra length, the exponent minus the index, occurs, so the number of halving partitions, three plus the number of indices meeting this condition, is constant on long blocks of exponents and increases by one when the exponent equals a threshold."
+        },
+        "zh": {
+          "statement": "减半分拆的定义同 c1。令 $a_\\ell(n)$ 为 $n$ 的长度为 $\\ell$ 的减半分拆个数,$a(n)=\\sum_\\ell a_\\ell(n)$。对 $r\\ge1$ 记 $T_r=2^r+r+1$,并令 $R_m=\\#\\{r\\ge1:T_r\\le m\\}$。则对所有 $m\\ge2$,$\\sum_{\\ell\\ge0}a_\\ell(2^m+1)z^\\ell=z^m(1+z+z^2)+\\sum_{r=1}^{R_m}z^{m-r}$;特别地 $b_m:=a(2^m+1)=3+R_m$。",
+          "title": "2 的幂加 1 的减半分拆的长度计数多项式",
+          "value": "它给出了 2 的幂加 1 处减半分拆的精确分类。所得阶梯函数(即这些分拆的个数作为指数的函数)的一阶差分含有很长的零块,这是非正则性定理及所有二进制推论的核心。\n\n证明对从 2 的幂加 1 出发的减半链进行分类:链先沿取值依次为更小的 2 的幂加 1 的上支前进,之后被迫进入 2 的幂。按长度统计可行的离开位置即得该多项式。对每个正下标,其阈值(2 的该下标次幂加该下标再加 1)不超过指数这一条件,恰好刻画对应的额外长度(指数减去该下标)何时出现,因此减半分拆个数(等于 3 加上满足该条件的下标个数)在指数的长区间上为常数,并在指数等于某个阈值处加一。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 88–96, 81–84",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang by a direct list classification. The note states that these identities also follow from Alekseyev's Theorem 5 (arXiv:2611.01243v1), together with his recurrence (12) and McConville–Propp–Sagan Proposition 2.2.",
+        "revision": "58629a2e5d01e986c86aee742fbb884f52f7060f",
+        "sha256": "a734d47434deadd6d811c3609af8c738508c7b8bcc4d14716fda06378a1f0583"
+      },
+      "state": "preparing",
+      "target_digest": "bd2adb31245de505fb19e9ee5f37f5f829537516c8d89a8fa65269b98390b27b"
+    }
+  }
 }
